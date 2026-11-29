@@ -1,0 +1,12 @@
+{
+  "name": "Serv8:Portal",
+  "short_name": "Serv8:Portal",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#3D7EA6",
+  "theme_color": "#3D7EA6",
+  "description": "Serv8 - requester self-service - submit and track tickets, search the knowledge base and known errors",
+  "orientation": "any",
+  "prefer_related_applications": false,
+  "icons": []
+}

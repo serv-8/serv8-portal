@@ -1,0 +1,39 @@
+{
+  "vertical": "serv8",
+  "services": [],
+  "apps": [
+    {
+      "slug": "portal",
+      "web_dir": "build/web",
+      "listing": {
+        "app_name": "Serv8:Portal",
+        "app_slug": "serv8-portal",
+        "description": "The requester self-service portal: raise an incident or a service request, follow your own tickets and reply to the desk, and search the known-error database for a self-service workaround first.",
+        "backend_url": "",
+        "supports_dcr": true,
+        "visibility": "public",
+        "status": "published",
+        "oauth_defaults": {
+          "grant_types": ["authorization_code", "refresh_token"],
+          "response_types": ["code"],
+          "token_endpoint_auth_method": "none",
+          "scopes": [
+            "openid",
+            "profile",
+            "email",
+            "offline_access",
+            "serv8:ticket:incident:create",
+            "serv8:ticket:incident:read",
+            "serv8:ticket:intake:create",
+            "serv8:ticket:message:create",
+            "serv8:ticket:request:create",
+            "serv8:catalog:item:read",
+            "serv8:problem:kedb:read",
+            "serv8:problem:kedb:lookup"
+          ],
+          "consent_required": false
+        }
+      }
+    }
+  ]
+}
