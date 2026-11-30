@@ -13,6 +13,8 @@
         "supports_dcr": true,
         "visibility": "public",
         "status": "published",
+        "auth_mode": "requester",
+        "allow_signup": true,
         "oauth_defaults": {
           "grant_types": ["authorization_code", "refresh_token"],
           "response_types": ["code"],
